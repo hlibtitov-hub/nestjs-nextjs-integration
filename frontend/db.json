@@ -1,0 +1,43 @@
+{
+  "challenges": [
+    {
+      "id": "1",
+      "title": "Sum of Two Numbers",
+      "category": "algorithms",
+      "level": "easy",
+      "description": "Write a function that takes two numbers and returns their sum.",
+      "functionName": "sum",
+      "starterCode": "function sum(a, b) {\n  // your code here\n}",
+      "tests": [
+        { "type": "equal", "name": "sum(1, 2)", "value": "sum(1, 2)", "output": "3", "weight": 1 },
+        { "type": "equal", "name": "sum(-1, 1)", "value": "sum(-1, 1)", "output": "0", "weight": 1 }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Reverse a String",
+      "category": "strings",
+      "level": "easy",
+      "description": "Write a function that reverses a given string.",
+      "functionName": "reverseString",
+      "starterCode": "function reverseString(str) {\n  // your code here\n}",
+      "tests": [
+        { "type": "equal", "name": "reverseString('hello')", "value": "reverseString('hello')", "output": "\"olleh\"", "weight": 1 }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "FizzBuzz",
+      "category": "algorithms",
+      "level": "medium",
+      "description": "Return 'Fizz' for multiples of 3, 'Buzz' for multiples of 5, 'FizzBuzz' for both.",
+      "functionName": "fizzBuzz",
+      "starterCode": "function fizzBuzz(n) {\n  // your code here\n}",
+      "tests": [
+        { "type": "equal", "name": "fizzBuzz(3)", "value": "fizzBuzz(3)", "output": "\"Fizz\"", "weight": 1 },
+        { "type": "equal", "name": "fizzBuzz(5)", "value": "fizzBuzz(5)", "output": "\"Buzz\"", "weight": 1 },
+        { "type": "equal", "name": "fizzBuzz(15)", "value": "fizzBuzz(15)", "output": "\"FizzBuzz\"", "weight": 1 }
+      ]
+    }
+  ]
+}

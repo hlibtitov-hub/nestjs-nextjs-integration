@@ -1,0 +1,79 @@
+body {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-main {
+    display: flex;
+    width: 50%;
+    height: auto;
+}
+.img-side {
+    background: #23155b;
+    display: flex;
+    height: auto;
+}
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.conteiner {
+    background: #f5f3f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    height: 470px;
+    padding: 15px;
+    margin: 15px;
+    box-shadow: 25px;
+    
+}
+.card {
+    background: white;
+    display: block;
+    text-align: center;
+    justify-content: center;
+    width: 150%;
+   padding: 12px;
+   box-shadow: 25px;
+}
+h2 {
+   text-align: center; 
+   color: rgb(150, 124, 236);
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+form input {
+   width: 60%;
+   padding: 12px;
+   margin-bottom: 15px;
+   border: none;
+   border-radius: 8px;
+   background: rgb(67, 44, 136);
+   color: #faf6f6;
+   font-size: 14px;
+   display: flex;
+   flex-direction: column;
+}
+button {
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+     padding: 12px;
+    width: 60%;
+    font-size: 14px;
+    border-radius: 8px;
+    background: rgb(32, 137, 228);
+    color: white;
+}
+p {
+    text-align: center;
+}
+.form-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
